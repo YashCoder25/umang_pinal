@@ -1,0 +1,9 @@
+.git/
+.vercel/
+.aistudio/
+node_modules/
+dist/
+build/
+coverage/
+.env*
+*.zip
